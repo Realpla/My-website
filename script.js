@@ -1,4 +1,4 @@
-
+// Smooth scroll for the nav links
 document.querySelectorAll('header.nav a').forEach(function (link) {
   link.addEventListener('click', function (e) {
     var target = document.querySelector(link.getAttribute('href'));
@@ -9,7 +9,7 @@ document.querySelectorAll('header.nav a').forEach(function (link) {
   });
 });
 
-
+// Typing effect for the role title
 (function () {
   var role = document.querySelector('.role');
   var cursor = role.querySelector('.cursor');
