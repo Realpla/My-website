@@ -49,7 +49,7 @@ A personal portfolio website of **Jhon Carl P. Sarno**, built with a retro pixel
 
 Open `index.html` in any web browser, or visit the live site:
 
-https://Realpla.github.io
+https://realpla.github.io/My-website/
 
 ## Author
 
